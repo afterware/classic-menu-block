@@ -1,11 +1,12 @@
 <?php
 /**
- * Plugin Name:       Classic Menu Block
+ * Plugin Name:       Classic Menu Block — Afterware
+ * Update URI: https://updates.afterware.io/classic-menu-block
  * Plugin URI:        https://github.com/spacedmonkey/classic-menu-block
  * Description:       A gutenberg block to use classic menus.
- * Requires at least: 5.9
- * Requires PHP:      5.6
- * Version:           0.1.7
+ * Requires at least: 6.8.3
+ * Requires PHP:      8.3.28
+ * Version:           0.1.7.1
  * Author:            Jonathan Harris
  * Author URI:        https://www.spacedmonkey.com/
  * License:           GPL-2.0-or-later
